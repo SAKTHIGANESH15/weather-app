@@ -1,0 +1,156 @@
+:root {
+    --background: #0f172a;
+    --card: #1e3859;
+    --forecast-card: #23334b;
+    --input: #23334b;
+    --primary: #3b82f6;
+    --text: #e2e8f0;
+    --radius: 15px;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
+.weather-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: left;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.search-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.search-form label {
+    width: 100%;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.search-form input {
+    flex: 1;
+    padding: 16px;
+    background-color: var(--input);
+    color: var(--text);
+    border: none;
+    border-radius: 8px;
+}
+
+.search-form button {
+    padding: 12px 16px;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.current-weather {
+    position: relative;
+    background-color: var(--card);
+    padding: 20px;
+    border-radius: var(--radius);
+    margin-bottom: 24px;
+}
+
+.current-weather h2 {
+    font-size: 14px;
+    font-weight: normal;
+    margin-bottom: 14px;
+}
+
+.city-name {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.current-temp {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.weather-icon {
+    position: absolute;
+    right: 20px;
+    top: 95px;
+    font-size: 26px;
+}
+
+.weather-condition {
+    margin-bottom: 20px;
+}
+
+.wind-speed,
+.humidity {
+    display: inline-block;
+    width: 49%;
+    padding-top: 16px;
+    border-top: 1px solid #385171;
+    font-size: 14px;
+}
+
+.humidity {
+    text-align: right;
+}
+
+.forecast h2 {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.forecast-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.forecast-card {
+    background-color: var(--forecast-card);
+    border-radius: 8px;
+    padding: 14px;
+    text-align: center;
+}
+
+.forecast-card h3 {
+    font-size: 14px;
+    font-weight: normal;
+    margin-bottom: 14px;
+}
+
+.forecast-card p {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.forecast-card p:last-child {
+    margin-bottom: 0;
+}
+@media (max-width: 600px) {
+    .forecast-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .current-temp {
+        font-size: 40px;
+    }
+}
+
+
+.footer-text {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 24px;
+}
